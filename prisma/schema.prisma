@@ -1,0 +1,43 @@
+datasource db {
+    provider = "postgresql"
+}
+
+generator client {
+    provider = "prisma-client"
+    output = "../generated/prisma"
+}
+
+model Lodging {
+    id              Int         @id @default(autoincrement())
+    createdAt       DateTime    @default(now())
+    name            String
+    description     String
+    street          String
+    city            String
+    state           String      @db.VarChar(2)
+    zip             String      @db.VarChar(5)
+    price           Float
+    owner           User        @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+    ownerId         Int
+    reservations    Reservation[]
+}
+
+model Reservation {
+    id              Int         @id @default(autoincrement())
+    createdAt       DateTime    @default(now())
+    start           DateTime
+    end             DateTime
+    lodging         Lodging     @relation(fields: [lodgingId], references: [id], onDelete: Cascade)
+    lodgingId       Int
+    user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+    userId          Int
+}
+
+model User {
+    id              Int         @id @default(autoincrement())
+    createdAt       DateTime    @default(now())
+    email           String      @unique
+    password        String
+    lodgings        Lodging[]
+    reservations    Reservation[]
+}

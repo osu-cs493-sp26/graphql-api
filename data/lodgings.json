@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Lodging 1",
+        "description": "This is lodging #1.",
+        "street": "1 NW Fake St.",
+        "city": "Corvallis",
+        "state": "OR",
+        "zip": "97330",
+        "price": 100.00,
+        "ownerId": 1
+    },
+    {
+        "name": "Lodging 2",
+        "description": "This is lodging #2.",
+        "street": "2 NW Fake St.",
+        "city": "Corvallis",
+        "state": "OR",
+        "zip": "97330",
+        "price": 200.00,
+        "ownerId": 2
+    },
+    {
+        "name": "Lodging 3",
+        "description": "This is lodging #3.",
+        "street": "3 NW Fake St.",
+        "city": "Corvallis",
+        "state": "OR",
+        "zip": "97330",
+        "price": 300.00,
+        "ownerId": 3
+    },
+    {
+        "name": "Lodging 4",
+        "description": "This is lodging #4.",
+        "street": "4 NW Fake St.",
+        "city": "Corvallis",
+        "state": "OR",
+        "zip": "97330",
+        "price": 400.00,
+        "ownerId": 4
+    },
+    {
+        "name": "Lodging 5",
+        "description": "This is lodging #5.",
+        "street": "5 NW Fake St.",
+        "city": "Corvallis",
+        "state": "OR",
+        "zip": "97330",
+        "price": 500.00,
+        "ownerId": 5
+    }
+]
