@@ -1,0 +1,39 @@
+type User {
+    id: Int!
+    email: String!
+    lodgings: [Lodging!]!
+    reservations: [Reservation!]!
+}
+
+type Lodging {
+    id: Int!
+    name: String!
+    description: String!
+    price: Float!
+    owner: User!
+    reservations: [Reservation!]!
+}
+
+type Reservation {
+    id: Int!
+    start: String!
+    end: String!
+    lodging: Lodging!
+    user: User!
+}
+
+type Query {
+    lodgings: [Lodging!]!
+    lodging(id: Int!): Lodging
+    reservation(id: Int!): Reservation
+    user(id: Int!): User
+}
+
+type Mutation {
+    createReservation(
+        start: String!,
+        end: String!,
+        userId: Int!,
+        lodgingId: Int!
+    ): Reservation
+}
